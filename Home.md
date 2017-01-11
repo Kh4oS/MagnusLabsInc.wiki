@@ -6,9 +6,9 @@ Here you will find a collection of peer-reviewed resources that will assist you 
 
 # Links for New Pilots
 
-_Glossary of Terms_ - a great starting point for any new pilot.
-_Career Guide_ - a guide to various careers; the biggest focus is on Industry (since that's what we do)
-_Guide to Corporations_ - a guide to help you find the right corporation / alliance for your needs.
+_Glossary of Terms_ - a great starting point for any new pilot.<br>
+_Career Guide_ - a guide to various careers; the biggest focus is on Industry (since that's what we do)<br>
+_Guide to Corporations_ - a guide to help you find the right corporation / alliance for your needs.<br>
 
 # Links for Experienced/Veteran Pilots
 
