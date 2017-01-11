@@ -15,3 +15,13 @@ _Guide to Corporations_ - a guide to help you find the right corporation / allia
 _Factional Warfare_ - a guide to Factional Warfare, often abbreviated FW.
 
 
+
+# Contributing to this Guide
+
+If you'd like to contribute to the guide,
+- Clone the wiki to your desktop
+- Make your desired changes
+- Make a pull request to this repository
+- We will then review what you've written and add it to the wiki if it meets our desired criteria*
+
+*: Well written, coherent, and generally fits in with the rest of our content.
